@@ -1,0 +1,301 @@
+body {
+    /*Definindo o tipo de cor da página Web*/
+    color: #02091a;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, sans-serif;
+    text-align: center;
+    margin: 0%;
+    background-image: linear-gradient(to right, hwb(0 82% 18%), #a3be70);
+}
+
+section {
+    /*Definindo o tipo de cor da página Web*/
+    background-image: linear-gradient(to right, hwb(0 82% 18%), #a3be70);
+    /*Distancia entre a borda da sectione e os demais conteudsos*/
+    margin: 20px;
+    /*Distancia entre o conteudo da section e a borda*/
+    padding: 20px;
+
+}
+
+
+img {
+    width: 800px;
+    /* largura desejada */
+    height: 500px;
+    /* altura desejada */
+    object-fit: cover;
+    /* garante que a imagem preencha o espaço sem deformar */
+    border-radius: 50px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+ul,
+ol {
+    list-style-position: inside;
+    padding: 0;
+    margin: 0 auto;
+    display: table;
+    text-align: center;
+}
+
+li a {
+    text-decoration: none;
+    color: lch(31.21% 127.76 306.33);
+}
+
+li a:hover {
+    /*Evento Hover, aplicado quando o mouse passa por cima do link , ao passar o mouse encima do link(menu) a cor do fundo ficará da cor definida abaixo*/
+    background-color: transparent;
+    color: oklab(67.31099999999999% 0.14685 0.13369);
+    text-decoration: none;
+}
+
+
+#Dicasdesegurança {
+    /*Deixa o fundo da seção com uma cor diferente*/
+    background-color: hsl(0, 53%, 54%);
+    /*Deixa a borda da seção com uma cor diferente*/
+    border: 1px solid hsl(0, 0%, 3%);
+    /*Deixa as bordas arredondadas*/
+    border-radius: 100px;
+    /*Deixa a sombra da seção com uma cor diferente*/
+    box-shadow: 5px 5px 10px #131212fd;
+
+}
+
+#Dicasdesegurança h2 {
+    /*Deixa o título da seção com uma cor diferente*/
+    color: hwb(56 7% 10%);
+}
+
+#Dicasdesegurança ul {
+    /*Deixa a lista não ordenada com uma cor diferente*/
+    color: #fff;
+}
+
+#Dicasdesegurança li {
+    /*Deixa os itens da lista com uma cor diferente*/
+    color: #fff;
+    font-size: 1.2em;
+}
+
+#Dicasdesegurança p {
+    /*Deixa o parágrafo com uma cor diferente*/
+    color: #fff;
+    font-size: 1.2em;
+}
+
+.segurança2 {
+    background-image: linear-gradient(to right, hwb(0 23% 27%), hsl(7, 55%, 51%));
+}
+
+
+.menu {
+    /*Deixa o fundo da barra de navegação com uma cor diferente*/
+    background-color: hwb(174 56% 40%);
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    box-shadow: hsl(0, 26%, 96%);
+    border-radius: 10px;
+    border: hsl(0, 6%, 6%);
+}
+
+#BarradeNavegação {
+    position: sticky;
+    top: 0;
+    background-color: #cccccc;
+    width: 100%;
+    height: 60px;
+    margin-top: 0%;
+}
+
+.menu a {
+    color: hsl(132, 100%, 99%);
+    padding: 10px;
+    text-decoration: none;
+    width: auto;
+    display: inline-block;
+    text-align: center;
+    background-color: hwb(174 56% 40%);
+}
+
+
+
+#cards {
+    display: flex;
+    justify-content: center;
+}
+
+#Visitetambém {
+    /*Deixa o fundo da seção com uma cor diferente*/
+    background-color: lab(98.64% 1.66 0.58 / 0.63);
+    /*Deixa as bordas arredondadas*/
+    /*Deixa a sombra da seção com uma cor diferente*/
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1) color white
+}
+
+#Visitetambém h2 {
+    /*Deixa o título da seção com uma cor diferente*/
+    color: oklab(0% 0 0);
+}
+
+#Visitetambém a {
+    /*Deixa a lista não ordenada com uma cor diferente*/
+    text-decoration: none;
+    color: hsl(239, 90%, 45%);
+}
+
+#Visitetambém p {
+    /*Deixa a lista não ordenada com uma cor diferente*/
+    color: #000;
+}
+
+#Visitetambém h3 {
+    /*Deixa os itens da lista com uma cor diferente*/
+    color: #000000;
+}
+
+#Visitetambém img {
+    /*Deixa a imagem com uma sombra*/
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+    /*Deixa a imagem com bordas arredondadas*/
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    text-align: center;
+    transition: ease 0.3s;
+}
+
+#cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* Permite quebrar para outra linha se necessário */
+    gap: 20px;
+    /* Espaçamento entre os cards */
+    padding: 20px;
+}
+
+#cards img {
+    background-color: #e0e0e0;
+    /* Substitui a cor LCH inválida */
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.945);
+    width: 100px;
+    height: 10rem;
+    margin-right: 10px;
+    object-fit: cover;
+    /* Garante que a imagem preencha corretamente */
+}
+
+.card {
+    background-color: hwb(0 93% 5% / 0.89);
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.959);
+    padding: 15px;
+    width: 200px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card:hover {
+    background-color: lch(61.82% 11.28 252.07);
+    transition: ease 0.2s;
+}
+
+.card a {
+    color: #ffa500;
+}
+
+/*Estilizando o menu responsivo para tamanhos de telas menores*/
+/*Faz o nosso menu ficar "invisivel" */
+.menuicone,
+.mobile-menu,
+#menu-check {
+    display: none;
+}
+
+
+/*@media é uma regra do CSS para responsividade ,que permite aplicar estilos diferentes dependendo do tamanho da tela do dispositivo, quando as telas são grandes demais ou pequenas demais*/
+@media(max-width: 768px) {}
+
+/*Escondendendo a barra de navegação antiga*/
+#BarradeNavegação {
+    display: none;
+}
+
+/*Oculta a caixinha do chekckbox*/
+#menu-check {
+    display: none;
+}
+
+.menuicone {
+    /*Exibe o menu responsivo*/
+    display: block;
+    color: lch(100% 0.01 296.81);
+    background-color: black;
+    padding: 10px;
+    cursor: pointer;
+
+}
+
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    background-color: #3f3939a2;
+    position: fixed;
+    top: 42px;
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 42px);
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.mobile-menu a {
+    color: hsl(0, 100%, 99%);
+    padding: 10px;
+    text-decoration: none;
+    border-top: 1px solid hsl(0, 0%, 80%);
+}
+
+/*Ativando o menu como checkbox*/
+#menu-check:checked+.menuicone+.mobile-menu {
+    display: flex;
+}
+
+.mobile-menu a:hover {
+    background-color: hsl(0, 0%, 46%);
+    color: lab(84.72% -12.47 83.48 / 0.849);
+}
+
+/*Fixando o menu responsivo no topo da página*/
+.menuicone {
+    position: sticky;
+    top: 0;
+}
+
+/*Fixando os itens do menu no topo da página*/
+Add commentMore actions .mobile-menu {
+    position: sticky;
+    top: 42px;
+}
+
+div.img {
+    /*Deixa a imagem com uma sombra*/
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+    /*Deixa a imagem com bordas arredondadas*/
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    background-color: #000;
+    color: hsl(80, 33%, 98%);
+    margin: 0px;
+    padding: 2px;
+}

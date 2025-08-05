@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏖🌊Praias do Brasil</title>
+    <!--Link para arquivos do CSS externo-->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!--Criando uma lista para o menu do site-->
+    <ul id="BarradeNavegação">
+        <li class="menu"> <a href="#Copacabana">Copacabana</a></li>
+        <li class="menu"> <a href="#Praiadoforno">Praia do Forno</a></li>
+        <li class="menu"> <a href="#Praiadoleme">Praia do Leme</a></li>
+        <li class="menu"> <a href="#Praiadocachorro">Praia do cachorro</a></li>
+        <li class="menu"> <a href="#Praiadopontal">Praia do Pontal</a></li>
+        <li class="menu"> <a href="#Cuidadosproverão">Cuidados pro verão 2025</a></li>
+        <li class="menu"> <a href="#Dicasdesegurança">Dicas de segurança</a></li>
+        <li class="menu"> <a href="#Visite também">Visite-nos também</a></li>
+    </ul>
+
+    <!--Criando a estrutura do men chek - menu que aparecerá quando a tela estiver pequena-->
+    <!-- Cria um checkbox que ficará invisivel e servirá de gatilho para abrir e fechar o menu-->
+    <input type="checkbox" id="menu-check">
+    <!--Cria um rótulo clicável que aciona o checkbox acima, ele sabe que precisa acionar o checkbox acima , devido ao parametro menu-check passado no atributo FOR, que corresponde ao mesmo ID do input type checkbox-->
+    <label for="menu-check" class="menuicone">&#9776;Menu</Menu></label>
+    <!--Estrutura mais recente que permite agrupar elementos de navegação da pagina-->
+    <nav class="mobile-menu">
+        <a href="#Copacabana">Copacabana</a>
+        <a href="#Praiadoforno">Praia do Forno</a>
+        <a href="#Praiadoleme">Praia do Leme</a>
+        <a href="#Praiadocachorro">Praia do cachorro</a>
+        <a href="#Praiadopontal">Praia do Pontal</a>
+        <a href="#Cuidadosproverão">Cuidados pro verão 2025</a>
+        <a href="#Dicasdesegurança">Dicas de segurança</a>
+        <a href="#Visitetambém">Visite-nos também</a>
+
+    </nav>
+
+
+    <h1>🌴🌊Praias do Brasil🌊🌴</h1>
+    <!--Estrutura de organização-->
+    <section id="Copacabana">
+        <h2>Praia de Copacabana - RJ</h2>
+        <!--Adiciona uma imagem, possui o atributo src onde se referencia a imagem (onde está) e o ALT auxilia na acessibilidade de exibir o texto na tela quando a imagem falhar-->
+        <div>
+            <img src="img/img/copacabana-beach.jpg"
+                alt="Imagem da Praia de Copacabana, com suas famosas ondas e cercada por prédios e com o Pão de Açúcar ao fundo.">
+            <img src="img/img/ipanema.jpg"
+                alt="Calçadão de Copacabana,com pessoas caminhando e correndo ao longo da praia.">
+        </div>
+        <!--Criando uma lista ordenada-->
+        <h2>Restaurantes recomendados</h2>
+        <ul> <!--Estrutura de lista não ordenada-->
+            <!--1º Item da Lista-->
+            <li>Nossa primeira recomendação é o restaurante <a href="https://marius.com.br/">Marius</a>, conhecido por
+                seu buffet de frutos do mar e carnes nobres.</li>
+            </li>
+            <!--2º Item da Lista-->
+            <li>Outra opção é o <a
+                    href="https://fogodechao.com.br/reservas/?gad_source=1&gad_campaignid=21214365051&gbraid=0AAAAA9Xmx0IkcJPvJzs9GBMptRTYpnuH0&gclid=Cj0KCQjw0erBBhDTARIsAKO8iqQ0ngu5-r4_hwLh-wjUIhEeOvYPMn8TEmurzqz0Yd4VoZvfL7Sj3F4aAirLEALw_wcB">Fogo
+                    de chão</a>, que nos oferece um vasto cardápio das mais diferentes carnes do mundo culinário.</li>
+            <!--3º Item da Lista-->
+            <li>Para quem busca algo nada clichê, o <a
+                    href="https://www.hachiko.com.br/faca-sua-reserva?gad_source=1&gad_campaignid=8363207266&gbraid=0AAAAAC_1nixd2sVBVMHX-bisPRiedvi2c&gclid=Cj0KCQjw0erBBhDTARIsAKO8iqQe6i_cCuIswyuyntshMSuKng0KODT0UZmVrjGKYnesWBib88iaYfYaAqVNEALw_wcB">Hachiko</a>
+                é uma ótima escolha, famoso por sua culinária japonesa, nos traz diversos tipos de cortes de diferentes
+                peixes.</li>
+
+        </ul><!--Fim da lista não ordenada-->
+        <h2>O que fazer em Copacabana!</h2>
+        <ol><!--Inicio da lista ordenada-->
+            <li>O mais clichê de se fazer numa praia; tomar sol , nadar ou simplesmemte relaxar com a sua familia na
+                areia da praia.</li>
+            <li>
+                Forte de Copacabana, um dos pontos turísticos mais visitados do Rio de Janeiro, é uma construção militar
+                que data do século 19 e oferece uma vista panorâmica incrível da praia.
+            </li>
+            <li>
+                Feirinha de Copacabana, que acontece todos os dias ao longo do calçadão, é um ótimo lugar para comprar
+                artesanato local, roupas e souvenirs.
+            </li>
+        </ol>
+
+    </section>
+    <section id="Praiadoforno">
+
+        <h2>Praia do Forno - RJ</h2>
+        <div>
+            <img src="img/img/forno.jpg"
+                alt="Imagem da Praia do Forno, uma praia paradisíaca com águas cristalinas e cercada por vegetação exuberante, localizada na Ilha Grande, Rio de Janeiro.">
+            <img src="img/img/praiadorosa1.jpg"
+                alt="Praia do Forno, uma praia tranquila e isolada, com águas cristalinas e cercada por falésias.">
+        </div>
+        <h2>Restaurantes recomendados para você degustar da melhor culinária dessa praia maravilhosa</h2>
+
+        <ul>
+            <li>Nossa primeira recomendação para esse lugar incrivel, temos o restaurante<a href="https://chillis.pt/">
+                    Chilis</a>, comida mexicana, um dos mais visitados do Rio de janeiro.</li>
+            <li>Segunda recomendação vai pros amantes de pizzas, a nossa tradicional pizzaria <a
+                    href="https://www.ferroefarinha.com.br/">Ferro e farinha</a>, com as mais deliciosas massas leves e
+                maravilhosas nos seus temperos.</li>
+            <li>Terceira e ultima recomendação dessa praia , vai o restaurante de comida japonesa<a
+                    href="https://kiyotasushi.com.br/"> Kiyota sushi</a>, com um rodizio perfeito pra quem gosta de
+                comer
+                muito.</li>
+        </ul>
+        <h2>O que fazer na Praia do Forno !</h2>
+        <ol>
+            <li>Na praia do forno você pode e deve como turista , fazer a trilha pela natureza com os amigos. </li>
+            <li>Visitar o Mirante da praia do forno com amigos e familiares.</li>
+            <li>Aproveitar bem o dia , acordando cedo e com isso , assistir ao incrivel nascer do Sol que esse lugar nos
+                privilegia ver.</li>
+        </ol>
+    </section>
+    <section id="Praiadoleme">
+
+        <h2>Praia do Leme - RJ</h2>
+        <div>
+            <img src="img/img/solnoleme.webp"
+                alt="Imagem da Praia do Leme, uma praia tranquila e menos movimentada, localizada ao lado de Copacabana, com vista para o Pão de Açúcar e o Morro do Leme.">
+            <img src="img/img/mirante-do-leme.jpg"
+                alt="Mirante do Leme, com vista panorâmica da praia e do mar, cercado por vegetação e rochas.">
+        </div>
+        <h2>Restaurantes recomendados para você degustar da melhor culinária dessa praia maravilhosa</h2>
+
+        <ul>
+            <li>Nossa primeira recomendação é o restaurante<a href="https://maguje.com/"> Maguje</a>,um lugar gostoso ,
+                com musica boa ao vivo pra voce curtir a noite. </li>
+            <li>Segunda recomendação , temos o restaurante<a href="https://joaquinabar.com.br/"> Joaquina Bar</a>, o
+                nome ja diz muito. Comida tipica brasileira com opções para os veganos.</li>
+            <li>Terceira recomendação , um lugar incrivel com <a href="https://bfw.group/olivo-cucina-e-pizzeria/">
+                    Olivo cucina e pizzeria</a>, pizzas saborosas e degustações de vinho.</li>
+        </ul>
+        <h2>O que fazer na praia do Leme !</h2>
+        <ol>
+            <li>Visitar a estatua que homenageia a escritora brasileira Clarisse Lispector.</li>
+            <li>Aproveitar o calçadão da praia para correr e caminhar pela manhã, e a noite a vista no mar fica incrivel
+                também.</li>
+            <li>Visitar também o Mirante do leme , que nos oferece uma vista panorâmica da orla e da praia com a
+                presença de vários pescadores.</li>
+        </ol>
+    </section>
+    <section id="Praiadocachorro">
+
+        <h2>Praia do Cachorro - PE</h2>
+        <div>
+            <img src="img/img/noronha.jpg"
+                alt="Imagem da Praia do Cachorro, uma praia tranquila e isolada, localizada na Ilha de Fernando de Noronha, com águas cristalinas e cercada por falésias.">
+            <img src="img/img/nadando.jpg"
+                alt="Nadando na Praia do Cachorro, com águas cristalinas e um cenário paradisíaco.">
+        </div>
+        <h2>Restaurantes recomendados para você degustar da melhor culinária desse paraiso que é Noronha</h2>
+
+        <ul>
+            <li>Nossa primeira recomendação é o restaurante<a href="https://www.pousadateju.com.br/"> Teju açu</a>,uma
+                Ecopousada , com culinária dentro do próprio local.</li>
+            <li>Segunda recomendação , temos o restaurante<a
+                    href="https://www.tripadvisor.pt/Restaurant_Review-g616328-d23391455-Reviews-Restaurante_Cigana_Do_Cajueiro_Noronha-Fernando_de_Noronha_State_of_Pernambuco.html">
+                    Cigana do Cajueiro</a>, o nome ja diz muito. Comida tipica brasileira com os pratos locais.</li>
+            <li>Terceira recomendação , um lugar incrivel de Noronha, o <a href="https://bardocachorro.com.br/"> Bar do
+                    cachorro</a>, comida boa , musica ao vivo e gente bonita.</li>
+        </ul>
+        <h2>O que fazer na praia do Cachorro !</h2>
+        <ol>
+
+            <li>Passeio de barco no meio do mar , para ver os golfinhos desse paraiso.</li>
+            <li>Mergulho batismo , um passeio que se tornará inesquecivel , mergulhos com Snorkel, visitando os corais e
+                recifes da ilha.</li>
+            <li>As melhores trilhas do nosso paraiso.</li>
+        </ol>
+    </section>
+    <section id="Praiadopontal">
+        <h2>Praia do Pontal - RJ</h2>
+        <div>
+            <img src="img/img/cristalina.jpg"
+                alt="Imagem da Praia do Pontal, uma praia tranquila e menos conhecida, localizada na zona oeste do Rio de Janeiro, com águas calmas e cercada por vegetação.">
+            <img src="img/img/pontal2.jpg"
+                alt="Praia do Pontal, com águas calmas e cercada por vegetação exuberante, ideal para relaxar e aproveitar a natureza.">
+        </div>
+        <h2>Restaurantes recomendados para você degustar da melhor culinária dessa praia maravilhosa</h2>
+
+        <ul>
+            <li>Nossa primeira recomendação é o restaurante<a
+                    href="https://www.tripadvisor.com.br/Restaurant_Review-g303503-d12375526-Reviews-Prosa_Restaurante-Paraty_State_of_Rio_de_Janeiro.html">
+                    Pontal</a>, um lugar para voce ir com sua familia. </li>
+            <li>Segunda recomendação , temos o restaurante<a
+                    href="https://www.tripadvisor.com.br/Restaurant_Review-g303503-d7992901-Reviews-Sarau_Paraty_Bar_e_Restaurante-Paraty_State_of_Rio_de_Janeiro.html">
+                    Paraty</a>, bar e restaurante , aconchegante e bem carioca. </li>
+            <li>Terceira recomendação , um lugar incrivel com <a
+                    href="https://www.tripadvisor.com.br/Restaurant_Review-g303503-d19875652-Reviews-Quintal_da_Vo_Hamburgueria_Artesanal-Paraty_State_of_Rio_de_Janeiro.html">
+                    Hamburgueria Paraty</a>,
+                hamburgueria artesanal, com um cardápio variado e saboroso.</li>
+            </li>
+        </ul>
+        <h2>O que fazer na praia do Pontal !</h2>
+        <ol>
+            <li>Mergulho: A água do mar é limpa e mais gelada, ideal para quem busca uma experiência refrescante e
+                relaxante.</li>
+            <li>Piquenique: A área arborizada é perfeita para quem deseja relaxar e aproveitar a natureza</li>
+            <li>Trilhas: A praia do Pontal é cercada por uma vegetação exuberante, ideal para quem gosta de caminhar e
+                explorar a natureza.</li>
+
+
+        </ol>
+    </section>
+    <section id="Cuidadosproverão">
+        <img src="img/img/itens.jpg"
+            alt="Itens de cuidados para o verão 2025, com uma imagem de um protetor solar, óculos de sol e uma garrafa de água.">
+        <h2>Cuidados para termos nesse verão 2025</h2>
+
+        <p>Para aproveitarmos as praias e os dias quentes do verão , devemos ter alguns cuidados, como por exemplo;</p>
+
+        <ul>
+            <li>Usar protetor solar para evitar queimaduras e proteger a pele dos raios UV.</li>
+            <li>Manter-se hidratado bebendo bastante água, especialmente em dias quentes.</li>
+            <li>Usar roupas leves e confortáveis, além de chapéus ou bonés para proteção contra o sol.</li>
+            <li>Evitar exposição ao sol durante os horários de pico, geralmente entre 10h e 16h.</li>
+            <li>Levar sempre uma toalha e um guarda-sol para se proteger do sol enquanto estiver na praia.</li>
+            <li>Respeitar as regras de segurança da praia, como nadar em áreas designadas e ficar atento às bandeiras de
+                sinalização.</li>
+            <li>Levar repelente para se proteger de insetos, especialmente em áreas próximas a vegetação.</li>
+            <li>Usar óculos de sol com proteção UV para proteger os olhos dos raios solares.</li>
+
+    </section>
+    <section id="Dicasdesegurança" class="segurança2">
+
+        <h2>Dicas de como não perder as crianças na praia</h2>
+
+        <p>Aqui vai alguns cuidados que devemos ter para que os nossos pequenos possam curtir sempre em segurança...</p>
+
+        <img src="img/img/salvavidas.jpg"
+            alt="Imagem de um salva-vidas observando a praia com um binóculo, garantindo a segurança dos banhistas.">
+        <ol>
+
+            <h2>Aqui estão algumas dicas para nos fazer lembrar a todo tempo</h2>
+
+            <li>Estabelecer um ponto de encontro claro e visível, como uma barraca ou um guarda-sol específico.</li><br>
+            <li>Vestir as crianças com roupas coloridas ou com estampas chamativas para facilitar a identificação à
+                distância.</li><br>
+            <li>Ensinar as crianças a não se afastarem do grupo e a sempre avisarem onde estão indo.</li><br>
+            <li>Utilizar pulseiras de identificação com o nome e telefone dos pais, caso a criança se perca.</li><br>
+            <li>Manter sempre um olhar atento e supervisionar as crianças enquanto brincam na areia ou na água.</li><br>
+            <li>Evitar levar objetos de valor que possam distrair as crianças e causar preocupação.</li><br>
+            <li>Levar brinquedos ou itens que ajudem a manter as crianças ocupadas perto de você.</li><br>
+            <li>Estabelecer regras claras sobre onde as crianças podem ir e o que podem fazer na praia.</li><br>
+
+        </ol>
+    </section>
+    <section id="Visitetambém">
+
+
+        <h2>Visite também</h2>
+        <!--A DIV tambem é uma estrutura organizadora de elementos-->
+        <div id="cards">
+            <!--Construindo cards-->
+            <!--Card nº1-->
+            <div class="card" style=" width :18rem;">
+                <img src="img/img/b-azul.png" alt="" style="width: 18rem;">
+                <div class="card-body">
+                    <h3 class="card-title">Praia do buraco azul</h3>
+                    <p class="card-text">Praia linda com aguas cristalinas, dando pra ver os peixinhos.</p>
+                    <a href="https://vidasemparedes.com.br/buraco-azul-jericoacoara/#google_vignette" class="btn">
+                        Visite-nos também</a><br>
+
+                </div>
+            </div>
+            <!--Card nº2-->
+            <div class="card" style="width: 18rem;">
+                <img src="img/img/sol.jpg" alt="" style="width: 18rem;">
+                <div class="card-body">
+                    <h3 class="card-title">Praia de Maresias</h3>
+                    <p class="card-text">Conhecida como a praia do Medina. Famosa pelas ondas e surfistas.</p>
+                    <a href="https://praiademaresias.com.br/" class="btn">Visite-nos também</a><br>
+                </div>
+            </div>
+
+            <!--Card nº3-->
+            <div class="card" style=" width: 18rem;">
+                <img src="img/img/dias.webp" alt="" style="width: 18rem;">
+                <div class="card-body">
+                    <h3 class="card-title">Praia do Lázaro</h3>
+                    <p class="card-text">Praia de areias claras e águas límpidas, com costeiras rochosas
+                        arborizadas.</p>
+                    <a href="https://turismo.ubatuba.sp.gov.br/praias/praia-do-lazaro/" class="btn">Visite-nos
+                        também</a><br>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <footer>
+        <p>&copy; Desenvolvido por Alisom Silva . Todos os direitos reservados.</p>
+
+    </footer>
+</body>
+
+</html>
